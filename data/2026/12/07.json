@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-07",
+  "timestamp": 1796660957963,
+  "baseCurrency": "USD",
+  "metals": [
+    {
+      "id": "gold-24k",
+      "name": "Gold 24K (99.9% Pure)",
+      "symbol": "XAU-24K",
+      "carat": "24K",
+      "purity": "99.9%",
+      "priceUsdOunce": 3784.3,
+      "priceUsdGram": 121.67,
+      "priceInrGram": 13101,
+      "priceInr10Gram": 131010,
+      "priceInrKg": 13101000,
+      "unit": "Troy Ounce",
+      "category": "Precious Metals"
+    },
+    {
+      "id": "gold-22k",
+      "name": "Gold 22K (91.6% Jewelry)",
+      "symbol": "XAU-22K",
+      "carat": "22K",
+      "purity": "91.6%",
+      "priceUsdOunce": 4010,
+      "priceUsdGram": 128.92,
+      "priceInrGram": 12010,
+      "priceInr10Gram": 120100,
+      "priceInrKg": 12010000,
+      "unit": "Troy Ounce",
+      "category": "Precious Metals"
+    },
+    {
+      "id": "gold-18k",
+      "name": "Gold 18K (75.0% Jewelry)",
+      "symbol": "XAU-18K",
+      "carat": "18K",
+      "purity": "75.0%",
+      "priceUsdOunce": 3278.45,
+      "priceUsdGram": 105.4,
+      "priceInrGram": 9819,
+      "priceInr10Gram": 98190,
+      "priceInrKg": 9819000,
+      "unit": "Troy Ounce",
+      "category": "Precious Metals"
+    },
+    {
+      "id": "silver",
+      "name": "Silver (99.9% Fine)",
+      "symbol": "XAG",
+      "carat": "999",
+      "purity": "99.9%",
+      "priceUsdOunce": 45.055,
+      "priceUsdGram": 1.4486,
+      "priceInrGram": 175,
+      "priceInr10Gram": 1750,
+      "priceInrKg": 175000,
+      "unit": "Troy Ounce",
+      "category": "Precious Metals"
+    },
+    {
+      "id": "platinum",
+      "name": "Platinum (95.0% Pure)",
+      "symbol": "XPT",
+      "carat": "950",
+      "purity": "95.0%",
+      "priceUsdOunce": 1352.4,
+      "priceUsdGram": 43.48,
+      "priceInrGram": 4050.39,
+      "priceInr10Gram": 40503.9,
+      "priceInrKg": 4050390,
+      "unit": "Troy Ounce",
+      "category": "Precious Metals"
+    },
+    {
+      "id": "aluminum",
+      "name": "Aluminum (99.7% Pure)",
+      "symbol": "ALU",
+      "purity": "99.7%",
+      "priceUsdOunce": 0.08687,
+      "priceUsdGram": 0.002793,
+      "priceUsdTon": 2792.75,
+      "priceInrGram": 0.2602,
+      "priceInr10Gram": 2.602,
+      "priceInrKg": 260.15,
+      "unit": "Metric Ton",
+      "category": "Industrial Metals"
+    }
+  ],
+  "currencies": [
+    {
+      "code": "EUR",
+      "name": "Euro",
+      "symbol": "€",
+      "rateToUsd": 1.082057,
+      "usdToRate": 0.9242
+    },
+    {
+      "code": "GBP",
+      "name": "British Pound",
+      "symbol": "£",
+      "rateToUsd": 1.298169,
+      "usdToRate": 0.7703
+    },
+    {
+      "code": "JPY",
+      "name": "Japanese Yen",
+      "symbol": "¥",
+      "rateToUsd": 0.006222,
+      "usdToRate": 160.7234
+    },
+    {
+      "code": "CAD",
+      "name": "Canadian Dollar",
+      "symbol": "C$",
+      "rateToUsd": 0.702685,
+      "usdToRate": 1.4231
+    },
+    {
+      "code": "AUD",
+      "name": "Australian Dollar",
+      "symbol": "A$",
+      "rateToUsd": 0.658317,
+      "usdToRate": 1.519
+    },
+    {
+      "code": "CHF",
+      "name": "Swiss Franc",
+      "symbol": "CHF",
+      "rateToUsd": 1.172411,
+      "usdToRate": 0.8529
+    },
+    {
+      "code": "INR",
+      "name": "Indian Rupee",
+      "symbol": "₹",
+      "rateToUsd": 0.010735,
+      "usdToRate": 93.1553
+    },
+    {
+      "code": "CNY",
+      "name": "Chinese Yuan",
+      "symbol": "¥",
+      "rateToUsd": 0.149835,
+      "usdToRate": 6.674
+    }
+  ],
+  "taxes": {
+    "gstPercentage": 3,
+    "customsDutyPercentage": 6,
+    "hallmarkFeeInr": 45,
+    "hallmarkGstPercentage": 18,
+    "lastUpdated": "2026-12-07"
+  }
+}
