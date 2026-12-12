@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "timestamp": 1797053353324,
+  "timestamp": 1797106529174,
   "baseCurrency": "USD",
   "metals": [
     {
@@ -65,11 +65,11 @@
       "symbol": "XPT",
       "carat": "950",
       "purity": "95.0%",
-      "priceUsdOunce": 1290.3,
-      "priceUsdGram": 41.48,
-      "priceInrGram": 3839.97,
-      "priceInr10Gram": 38399.7,
-      "priceInrKg": 3839970,
+      "priceUsdOunce": 1287.7,
+      "priceUsdGram": 41.4,
+      "priceInrGram": 3832.56,
+      "priceInr10Gram": 38325.6,
+      "priceInrKg": 3832560,
       "unit": "Troy Ounce",
       "category": "Precious Metals"
     },
