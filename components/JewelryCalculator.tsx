@@ -83,8 +83,7 @@ export default function JewelryCalculator({ currentData, currencyMode }: Jewelry
 
   const presets = [
     { label: "Ring",    weight: 4  },
-    { label: "10g Coin", weight: 10, sterling: false },
-    { label: "10g Silver 925", weight: 10, sterling: true },
+    { label: "10g Coin", weight: 10 },
     { label: "Chain",   weight: 16 },
     { label: "Bangle",  weight: 24 },
     { label: "Bridal",  weight: 48 },
@@ -130,28 +129,6 @@ Source: DailyVaultRates`.trim();
         </p>
       </div>
 
-      {/* ── PRESET WEIGHT BUTTONS ──────────────────────────────────── */}
-      <div className="flex flex-wrap gap-1.5 mb-4">
-        {presets.map((p) => (
-          <button
-            key={p.label}
-            disabled={p.sterling && !sterlingRate}
-            onClick={() => {
-              if (p.sterling) setSelectedMetalId("silver-925");
-              setWeightGrams(p.weight);
-            }}
-            className="rounded-lg px-2.5 py-1 disabled:opacity-50 text-[11px] font-bold transition-all duration-200"
-            style={
-              weightGrams === p.weight && (p.sterling === undefined || p.sterling === isSterling)
-                ? { background: "rgba(245,158,11,0.15)", border: "1px solid rgba(245,158,11,0.40)", color: "#FBBF24" }
-                : { background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", color: "#64748B" }
-            }
-          >
-            {p.label}
-          </button>
-        ))}
-      </div>
-
       {/* ── STEP 1: METAL SELECTOR ─────────────────────────────────── */}
       <div className="mb-4">
         <p className="text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-2 flex items-center gap-1.5">
@@ -182,6 +159,25 @@ Source: DailyVaultRates`.trim();
             );
           })}
         </div>
+      </div>
+
+      {/* ── PRESET WEIGHT BUTTONS ──────────────────────────────────── */}
+      <div role="group" aria-label="Item weight presets" className="flex flex-wrap gap-1.5 mb-4">
+        {presets.map((p) => (
+          <button
+            key={p.label}
+            aria-pressed={weightGrams === p.weight}
+            onClick={() => setWeightGrams(p.weight)}
+            className="rounded-lg px-2.5 py-1 text-[11px] font-bold transition-all duration-200"
+            style={
+              weightGrams === p.weight
+                ? { background: "rgba(245,158,11,0.15)", border: "1px solid rgba(245,158,11,0.40)", color: "#FBBF24" }
+                : { background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", color: "#64748B" }
+            }
+          >
+            {p.label}
+          </button>
+        ))}
       </div>
 
       {/* ── STEP 2: WEIGHT ─────────────────────────────────────────── */}
